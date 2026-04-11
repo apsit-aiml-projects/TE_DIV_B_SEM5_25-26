@@ -89,7 +89,8 @@ python main.py
 
 * Do NOT upload `.env` or credential files
 * Ensure Tesseract is properly installed
-* Works best with clear, high-resolution images
+* Works best with clear, high-resolution images. Avoid using handwritten text images.
+
 
 ## 📌 Future Improvements
 
@@ -98,8 +99,4 @@ python main.py
 * 🌍 Multi-language support
 * 🤖 Handwriting recognition
 
-## 👤 Author
-
-Your Name
-GitHub: https://github.com/your-username
 
